@@ -1,0 +1,1 @@
+Real estate odoo project is a comprehensive solution for managing real estate properties, clients, and transactions using the Odoo platform. This project aims to streamline the processes involved in real estate management, including property listings, client management, sales tracking, and reporting.
